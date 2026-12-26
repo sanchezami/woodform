@@ -9,3 +9,20 @@
 @media(min-width:1100px){.estimate-card label{font-size:14px}.estimate-card select,.estimate-card input{font-size:15px}.estimate-card{padding:38px 42px}}
 @media(max-width:850px){.estimate-section{gap:6%}}
 @media(max-width:600px){.estimate-section{grid-template-columns:1fr;gap:22px;padding-top:0;padding-bottom:45px}.estimate-card{padding:25px 20px}}
+
+/* Небольшие визуальные доработки каталога и мобильной навигации */
+.catalog-price{margin:22px 0 0!important;padding:15px 17px;border-left:2px solid #a18d6f;background:#f4f1e9;max-width:330px}
+.catalog-price span{display:block;font-size:9px;letter-spacing:.14em;color:#8b806e;margin-bottom:7px}
+.catalog-price strong{font:600 16px Manrope,sans-serif;color:#34362f}
+.price-disclaimer{font-size:11px;line-height:1.7;color:#88877d;margin:0 0 10px}
+.request-form .form-hint{margin-top:14px;padding:12px 14px;background:#eeeadf;border-left:2px solid #a18d6f;color:#68685f}
+.request-form button:disabled{opacity:.6;cursor:wait}
+@media(max-width:600px){
+  .header-cta{font-size:11px;padding:9px 0}
+  .header-cta span,.btn span,.text-link span,.under-link span{display:inline-grid;place-items:center;width:25px;height:25px;border:1px solid currentColor;border-radius:50%;font-size:15px;margin-left:10px;vertical-align:middle}
+  .btn{min-height:52px;gap:12px}
+  .under-link,.text-link{display:inline-flex;align-items:center;gap:8px;min-height:42px}
+  .catalog-price{max-width:none;padding:14px 15px}
+  .catalog-price strong{font-size:15px}
+  .telegram-float{font-size:23px}
+}
