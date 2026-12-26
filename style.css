@@ -26,3 +26,21 @@
   .catalog-price strong{font-size:15px}
   .telegram-float{font-size:23px}
 }
+
+/* Clean arrow treatment: simple editorial arrow, no sticker-like circle */
+@media(max-width:600px){
+  .header-cta span,.btn span,.text-link span,.under-link span{
+    display:inline;
+    width:auto;height:auto;
+    border:0;border-radius:0;
+    background:none;
+    font-size:19px;
+    line-height:1;
+    margin-left:12px;
+    vertical-align:baseline;
+    font-weight:400;
+  }
+  .btn{justify-content:space-between}
+  .text-link,.under-link{min-height:0;gap:0}
+  .category-card span b{font-size:19px;font-weight:400}
+}
